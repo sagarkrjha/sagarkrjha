@@ -75,10 +75,10 @@ Complete, clean, end-to-end modern C++20 implementation of the Log-Structured Me
 
 | Metric | Value | Metric | Value |
 | :--- | :---: | :--- | :---: |
-| **Public Repositories** | `10` | **Total Stars Earned** | `16` |
-| **Total Lines of Code** | `213,353` | **Public Contributions** | `633` |
+| **Public Repositories** | `9` | **Total Stars Earned** | `16` |
+| **Total Lines of Code** | `199,782` | **Public Contributions** | `632` |
 | **Total Commits** | `337` | **Pull Requests Opened** | `47` |
-| **Current Streak** | `0 days` | **Longest Streak** | `15 days` |
+| **Current Streak** | `0 days` | **Longest Streak** | `22 days` |
 | **Followers** | `26` | **Following** | `6` |
 
 - **Codebase Composition:** `JavaScript` (48.2%) · `TypeScript` (16.0%) · `HTML` (15.7%) · `C++` (11.6%) · `CSS` (6.5%)
@@ -101,4 +101,4 @@ Complete, clean, end-to-end modern C++20 implementation of the Log-Structured Me
 
 ---
 
-*Profile generated dynamically via [GitHub Actions](https://github.com/sagarkrjha/sagarkrjha/actions) · Last synced: `2026-11-29 05:29 UTC`*
+*Profile generated dynamically via [GitHub Actions](https://github.com/sagarkrjha/sagarkrjha/actions) · Last synced: `2026-11-30 05:59 UTC`*
