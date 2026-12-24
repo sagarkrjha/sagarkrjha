@@ -36,7 +36,7 @@ A Git-compatible distributed version control system implemented from first princ
 - Containerized Docker distribution and automated cross-platform releases for Windows, Linux, and macOS
 
 ### [CodeShelf](https://github.com/sagarkrjha/codeshelf)
-*`TypeScript` · ★ 1 · Release: [v0.3.7](https://github.com/sagarkrjha/codeshelf/releases/tag/v0.3.7) · [Repository](https://github.com/sagarkrjha/codeshelf)*
+*`TypeScript` · ★ 1 · Release: [v1.0.0](https://github.com/sagarkrjha/codeshelf/releases/tag/v1.0.0) · [Repository](https://github.com/sagarkrjha/codeshelf)*
 
 Developer snippet and knowledge management system spanning desktop, VS Code extension, and web. Local-first workspace with technology normalization, weighted lexical search, Myers diff revision history, and optional Gemini AI autofill.
 
@@ -76,12 +76,12 @@ Complete, clean, end-to-end modern C++20 implementation of the Log-Structured Me
 | Metric | Value | Metric | Value |
 | :--- | :---: | :--- | :---: |
 | **Public Repositories** | `9` | **Total Stars Earned** | `17` |
-| **Total Lines of Code** | `200,366` | **Public Contributions** | `671` |
-| **Total Commits** | `376` | **Pull Requests Opened** | `47` |
-| **Current Streak** | `0 days` | **Longest Streak** | `22 days` |
+| **Total Lines of Code** | `201,876` | **Public Contributions** | `716` |
+| **Total Commits** | `418` | **Pull Requests Opened** | `49` |
+| **Current Streak** | `1 days` | **Longest Streak** | `22 days` |
 | **Followers** | `26` | **Following** | `6` |
 
-- **Codebase Composition:** `JavaScript` (48.0%) · `TypeScript` (16.3%) · `HTML` (15.7%) · `C++` (11.6%) · `CSS` (6.5%)
+- **Codebase Composition:** `JavaScript` (47.5%) · `TypeScript` (17.1%) · `HTML` (15.5%) · `C++` (11.4%) · `CSS` (6.5%)
 
 ## Problem Solving & Algorithms
 
@@ -96,9 +96,9 @@ Complete, clean, end-to-end modern C++20 implementation of the Log-Structured Me
 
 - Recognized as **XERJ Corpus Hub Contributor** — *Work in [`sagarkrjha/minigit`](https://github.com/sagarkrjha/minigit) selected as open reference memory for AI coding agents.* ([View](https://hub.xerj.org/contributors/sagarkrjha.html))
 - Shipped **MiniGit v1.12.0** — *Published native cross-platform binaries with automated GitHub Actions CI/CD.* ([View](https://github.com/sagarkrjha/minigit/releases/tag/v1.12.0))
-- Shipped **CodeShelf v0.3.7** — *Published native cross-platform binaries with automated GitHub Actions CI/CD.* ([View](https://github.com/sagarkrjha/codeshelf/releases/tag/v0.3.7))
+- Shipped **CodeShelf v1.0.0** — *Published native cross-platform binaries with automated GitHub Actions CI/CD.* ([View](https://github.com/sagarkrjha/codeshelf/releases/tag/v1.0.0))
 - Earned **17+ GitHub Stars** across open-source systems projects. — *Recognized for building first-principles developer tooling and version control architecture.* ([View](https://github.com/sagarkrjha?tab=repositories))
 
 ---
 
-*Profile generated dynamically via [GitHub Actions](https://github.com/sagarkrjha/sagarkrjha/actions) · Last synced: `2026-12-23 04:41 UTC`*
+*Profile generated dynamically via [GitHub Actions](https://github.com/sagarkrjha/sagarkrjha/actions) · Last synced: `2026-12-24 04:47 UTC`*
